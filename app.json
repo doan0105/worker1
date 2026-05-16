@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Đồ Đạc Của Tôi",
+    "slug": "do-dac-cua-toi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF8F0"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.dodaccuatoi",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Cần camera để chụp ảnh đồ vật và phòng",
+        "NSPhotoLibraryUsageDescription": "Cần truy cập ảnh để chọn ảnh đồ vật",
+        "NSSpeechRecognitionUsageDescription": "Cần nhận diện giọng nói để nhập đồ vật"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFF8F0"
+      },
+      "package": "com.yourname.dodaccuatoi",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Cần truy cập ảnh để chọn ảnh đồ vật",
+          "cameraPermission": "Cần camera để chụp ảnh đồ vật"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "scheme": "dodaccuatoi"
+  }
+}
